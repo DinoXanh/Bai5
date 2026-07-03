@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Đăng Ký Khóa Học</title>
+</head>
+<body>
+
+    <h2>Đăng Ký Khóa Học</h2>
+
+    <form action="/submit" method="POST">
+
+        <label for="name">Họ tên:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="course">Chọn khóa học:</label><br>
+        <select id="course" name="course">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+        </select><br><br>
+
+        <label>Chọn ca học:</label><br>
+
+        <input type="radio" id="morning" name="session" value="Sáng" required>
+        <label for="morning">Sáng</label><br>
+
+        <input type="radio" id="afternoon" name="session" value="Chiều">
+        <label for="afternoon">Chiều</label><br>
+
+        <input type="radio" id="evening" name="session" value="Tối">
+        <label for="evening">Tối</label><br><br>
+
+        <button type="submit">Gửi thông tin</button>
+        <button type="reset">Huỷ</button>
+
+    </form>
+
+</body>
+</html>
